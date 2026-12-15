@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("ts-wait");setTimeout(function(){document.documentElement.classList.remove("ts-wait")},2500)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téo Hebra · CNRS researcher at ICBMS, Lyon · CHEM-OMICS</title>
+<meta name="description" content="Téo Hebra, biochemist, CNRS researcher at ICBMS in Lyon, leads the research line Functional biochemistry at evolutionary scales within the CHEM-OMICS team: who he is, highlights of his CV, selected publications, and the full CV as a PDF.">
+<style id="person">
+@font-face{font-family:"Charter";src:url("assets/charter-400-x.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Charter";src:url("assets/charter-400i-x.woff") format("woff");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Charter";src:url("assets/charter-700-x.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/inter-100-900-x.woff") format("woff");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{font-size:clamp(100%,min(62.5% + .48vw,62.5% + 1vh),130%);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+:root{--ink:#14161B;--forest:#0E1D18;--leaf:#1D5B47;--line:#E2E5E3;--gold:#E2B730;--gold2:#C39B0C;--tint:#F6F5F1;
+  --pad:clamp(1.25rem,4.6vw,5rem);--frame:min(100% - 2 * var(--pad),84rem);--nav:3.25rem;
+  --pw:clamp(11rem,14vw,15rem);--sw:clamp(16rem,20vw,21rem);--cg:clamp(2rem,3.2vw,3.25rem)}
+body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.62 "Charter",Georgia,serif;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+a{color:inherit}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+::selection{background:#D3EADC;color:var(--ink)}
+.wrap{width:var(--frame);margin-inline:auto}
+.top,.pi,.links,.dl,.side .d,.side h2,.ro,.key,.foot-meta{font-family:"Inter",system-ui,sans-serif;font-feature-settings:"cv11","ss01"}
+[id]{scroll-margin-top:calc(var(--nav) + 1rem)}
+.top{position:sticky;top:0;z-index:5;background:var(--forest)}
+.top .wrap{height:var(--nav);display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;font:700 .9rem/1 "Charter",Georgia,serif;letter-spacing:.05em;text-decoration:none}
+.brand .mark{width:1.25rem;height:1.25rem}.brand .mark circle{fill:#fff}
+.top nav{display:flex;gap:1.1rem;font-size:.84rem;font-weight:450;letter-spacing:.01em}
+.top nav a{color:rgba(255,255,255,.7);text-decoration:underline 1px transparent;text-underline-offset:.55em;transition:color .15s,text-decoration-color .15s}
+.top nav a:hover{color:#fff;text-decoration-color:currentColor}
+.pf{display:grid;grid-template-columns:var(--pw) minmax(0,1fr) var(--sw);column-gap:var(--cg)}
+.hero{background:var(--forest);color:#fff}
+.hd{--h1:3.25rem;display:grid;grid-template-columns:var(--pw) minmax(0,1fr) auto;column-gap:var(--cg);
+  grid-template-areas:"ph nm ln" "ph pi dl" "ph . .";grid-template-rows:auto auto 1fr;padding-block:2.5rem 2.1rem}
+.photo{grid-area:ph;align-self:start;margin:calc(.129 * var(--h1)) 0 calc(-1.25 * var(--pw));position:relative;z-index:1}
+.photo img,.ph-none{display:block;width:100%;aspect-ratio:4 / 5;height:auto;object-fit:cover;border-radius:.45rem;
+  box-shadow:0 1px 2px rgba(0,0,0,.18),0 10px 28px rgba(14,29,24,.22)}
+.ph-none{background:linear-gradient(160deg,#2A6B55,#1D5B47 55%,#16483A);display:grid;place-items:center}
+.ph-none span{font:700 3.6rem/1 "Charter",Georgia,serif;color:rgba(255,255,255,.28);letter-spacing:.04em}
+.nm{grid-area:nm;align-self:last baseline}
+.nm h1{font:700 var(--h1)/1 "Charter",Georgia,serif;letter-spacing:-.005em;margin:0}
+.nm .theme{font-size:1.42rem;line-height:1.22;color:#fff;margin:.42rem 0 0}
+.act{display:contents}
+.hd .links{grid-area:ln;align-self:last baseline;justify-self:start;position:relative;top:-.342rem}
+.pw{grid-area:pi;align-self:start;margin-top:1rem;container-type:inline-size}
+.pi{width:fit-content;max-width:100%;font-size:.84rem;line-height:1.45;color:rgba(255,255,255,.72);
+  margin:0;border-top:1px solid var(--gold);padding-top:.75rem}
+@container (max-width:34.5rem){.pi .sep{display:none}.pi .tm{display:block}}
+.pi b{color:#fff;font-weight:600}
+.pi a{color:#fff;font-weight:600;text-decoration:underline 1px rgba(255,255,255,.3);text-underline-offset:.25em}
+.pi a:hover{text-decoration-color:currentColor}
+.links{display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;list-style:none;padding:0;margin:0;font-size:.84rem;font-weight:450}
+.links a{text-decoration:underline 1px;text-underline-offset:.3em}
+.hero .links a{color:rgba(255,255,255,.86);text-decoration-color:rgba(255,255,255,.3)}
+.hero .links a:hover{color:#fff;text-decoration-color:currentColor}
+.dl{grid-area:dl;align-self:end;justify-self:start;margin-bottom:.303rem;display:inline-flex;align-items:baseline;gap:.55rem;
+  padding:.55rem 1.1rem .58rem;border-radius:999px;border:1px solid var(--gold);color:#fff;font-size:.84rem;font-weight:600;
+  line-height:1;text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s}
+.dl small{font-size:.74rem;font-weight:400;color:rgba(255,255,255,.66)}
+.dl:hover{background:var(--gold);color:var(--forest)}.dl:hover small{color:inherit}
+main{padding-top:2.9rem}
+.about{grid-column:2}
+.bio p{margin:0 0 .9em;font-size:1.15rem;line-height:1.62}
+.bio p:last-child{margin-bottom:0}
+.mk{background-image:linear-gradient(to bottom,transparent 38%,#BDDDC8 38%,#BDDDC8 90%,transparent 90%);
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.side{grid-column:3;display:grid;row-gap:2rem;align-content:start}
+.side h2{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);
+  border-top:1px solid var(--gold);padding-top:.6rem;margin:0 0 .85rem}
+.side ol{list-style:none;margin:0;padding:0;display:grid;row-gap:.85rem}
+.side li span{display:block}
+.side .d{font-size:.74rem;font-weight:600;line-height:1.3;color:var(--leaf);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.side .t{font-weight:700;line-height:1.35;margin-top:.12rem}
+.side .w{font-size:.88rem;line-height:1.42}
+.pubs{background:var(--tint);margin-top:4rem;padding-block:3rem 3.4rem}
+.pubs h2{grid-column:1;font:400 1.42rem/1.22 "Charter",Georgia,serif;margin:0}
+.pubs .bd{grid-column:2 / 4}
+.pl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem calc(var(--cg) * 1.2)}
+.pl li>*{display:block}
+.pl .ti{font-weight:700;line-height:1.38;text-decoration:none}
+.pl a.ti:hover{text-decoration:underline 1px;text-underline-offset:.2em}
+.pl .au{font-size:.88rem;line-height:1.45;margin-top:.3rem}
+.pl .ve,.pl .nt{font-size:.88rem;line-height:1.45}
+.pl .nt{font-style:italic}
+.pl .ro{display:inline-block;margin-top:.4rem;font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--leaf)}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.74rem;margin:1.8rem 0 0}
+.more{margin:.55rem 0 0;font-size:.95rem}
+.more a{text-decoration:underline 1px;text-underline-offset:.2em}
+.bio a{text-decoration:underline 1px rgba(29,91,71,.45);text-underline-offset:.2em}
+.bio a:hover{text-decoration-color:currentColor}
+footer{background:var(--forest);color:#fff}
+footer .wrap{padding-block:clamp(2.25rem,6vh,3.5rem) 1.6rem}
+footer .fw{font:700 1.75rem/1 "Charter",Georgia,serif;margin:0 0 .45rem}
+footer .ft{color:rgba(255,255,255,.82);margin:0 0 1.6rem;line-height:1.4}
+.foot-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;border-top:1px solid rgba(255,255,255,.14);
+  padding-top:1rem;font-size:.8rem;line-height:1.5;color:rgba(255,255,255,.66)}
+.foot-meta b{color:#fff;font-weight:600}
+.foot-meta a{color:#fff;text-decoration:underline 1px rgba(255,255,255,.3);text-underline-offset:.25em}
+.foot-meta a:hover{text-decoration-color:currentColor}
+@media (min-width:1181px){.hero{display:grid;align-content:center;
+  min-height:calc(clamp(17rem,min(34vh + 3rem,28vw + 6rem),34rem) - 3.25rem)}
+  .hd{padding-block:2rem 1.5rem}}
+footer ::selection{background:rgba(255,255,255,.24);color:#fff}
+.kl{display:block;white-space:nowrap;text-align:left;contain:inline-size}
+.kh::after{content:"-"}
+.ts-wait .bio{visibility:hidden}
+.ts-br{text-align:justify;-webkit-hyphens:manual;hyphens:manual}
+body[data-ph="band"] .photo{margin-bottom:0}
+body[data-ph="band"] .hd{padding-bottom:2.4rem}
+body[data-hl="rows"] .side{grid-column:1 / -1;grid-template-columns:subgrid;row-gap:2.6rem;margin-top:3.4rem}
+body[data-hl="rows"] .side section{grid-column:1 / -1;display:grid;grid-template-columns:subgrid;
+  border-top:1px solid var(--line);padding-top:1.3rem}
+body[data-hl="rows"] .side h2{grid-column:1;font:400 1.42rem/1.22 "Charter",Georgia,serif;letter-spacing:0;text-transform:none;
+  color:var(--ink);border:0;padding:0;margin:0}
+body[data-hl="rows"] .side ol{grid-column:2 / -1;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cg)}
+body[data-hl="rows"] .pubs{margin-top:4.2rem}
+@media (max-width:1180px){
+  .pf{grid-template-columns:var(--pw) minmax(0,1fr)}
+  .side{grid-column:2;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--cg);margin-top:2.6rem}
+  .side section:last-child{grid-column:2}
+  body[data-hl="rows"] .side{grid-column:1 / -1;grid-template-columns:subgrid;margin-top:3rem}
+  body[data-hl="rows"] .side section:last-child{grid-column:1 / -1}
+  body[data-hl="rows"] .side ol{grid-column:2}
+  .pubs .bd{grid-column:2}
+  .pl{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:960px){
+  body[data-hl="rows"] .side ol{grid-template-columns:minmax(0,1fr)}
+  .hd{grid-template-columns:var(--pw) minmax(0,1fr);grid-template-areas:"ph nm" "ph pi" "ph ac" "ph .";
+    grid-template-rows:auto auto auto 1fr}
+  .nm{align-self:start}
+  .act{grid-area:ac;display:flex;flex-direction:column;align-items:flex-start;gap:1rem;margin-top:1.4rem}
+  .hd .links,.dl{grid-area:auto;align-self:auto;justify-self:auto;position:static;margin:0}
+  body[data-ph] .photo{margin-bottom:0}
+  body[data-ph] .hd{padding-bottom:2.2rem}
+}
+@media (max-width:760px){
+  :root{--pw:9.5rem}
+  .pf{grid-template-columns:minmax(0,1fr)}
+  .hd{--h1:2.6rem;grid-template-columns:minmax(0,1fr);grid-template-areas:"ph" "nm" "pi" "ac";
+    grid-template-rows:none;padding-top:2rem}
+  .pi{border-top:0;padding-top:0}
+  .pi::before{content:"";display:block;width:var(--pw);border-top:1px solid var(--gold);margin-bottom:.75rem}
+  .about,.side,.pubs h2,.pubs .bd{grid-column:1}
+  .side{grid-template-columns:minmax(0,1fr)}
+  .side section:last-child{grid-column:1}
+  body[data-hl="rows"] .side{grid-column:1;display:grid;grid-template-columns:minmax(0,1fr)}
+  body[data-hl="rows"] .side section{grid-column:1;grid-template-columns:minmax(0,1fr)}
+  body[data-hl="rows"] .side h2{margin-bottom:1rem}
+  body[data-hl="rows"] .side ol{grid-column:1;grid-template-columns:minmax(0,1fr)}
+  body[data-ph] .photo{width:var(--pw);margin:0 0 1.4rem}
+  .pubs h2{margin-bottom:1.2rem}
+  .bio p{font-size:1.06rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.join{padding-block:3.4rem 3.6rem}
+.join h2{grid-column:1;font:400 1.42rem/1.22 "Charter",Georgia,serif;margin:0}
+.join .bd{grid-column:2}
+.join p{margin:0 0 .8em;font-size:1.06rem;line-height:1.62}
+.join .mail{margin:1.1rem 0 0;font:600 .9rem/1.4 "Inter",system-ui,sans-serif}
+.join .mail a{color:var(--leaf);text-decoration:underline 1px;text-underline-offset:.3em}
+.pbh .pf{padding-block:2.5rem 2.3rem}
+.pbt{grid-column:2 / -1}
+.pbt h1{font:700 3.25rem/1 "Charter",Georgia,serif;letter-spacing:-.005em;margin:0 0 1.1rem}
+.pbt .pi{margin-bottom:1rem}
+.pbt .links{margin-top:.2rem}
+.plist{padding-block:3rem 3.6rem}
+.plist h2{font:400 1.42rem/1.22 "Charter",Georgia,serif;margin:0}
+.grp{border-top:1px solid var(--line);padding-top:1.3rem;row-gap:1.6rem}
+.grp+.grp{margin-top:3.2rem}
+.grp>h2{grid-column:1}
+.grp>.bd{grid-column:2 / -1}
+.yr{display:grid;grid-template-columns:4.2rem minmax(0,1fr);column-gap:1.5rem}
+.yr+.yr{margin-top:2rem}
+.yr h3{font:600 .84rem/1.5 "Inter",system-ui,sans-serif;color:var(--leaf);margin:0;padding-top:.08rem;font-variant-numeric:tabular-nums}
+.fl{list-style:none;margin:0;padding:0;display:grid;row-gap:1.35rem}
+.fl li{display:grid;grid-template-columns:2.2rem minmax(0,1fr)}
+.fl .n{font:500 .74rem/1.9 "Inter",system-ui,sans-serif;color:rgba(20,22,27,.5);font-variant-numeric:tabular-nums}
+.fl li div>*{display:block}
+.fl .ti{font-weight:700;line-height:1.38;text-decoration:none}
+.fl a.ti:hover{text-decoration:underline 1px;text-underline-offset:.2em}
+.fl .au{font-size:.88rem;line-height:1.45;margin-top:.3rem}
+.fl .ve,.fl .nt{font-size:.88rem;line-height:1.45}
+.fl .nt{font-style:italic}
+.fl .ro{display:inline-block;margin-top:.35rem;font:600 .66rem/1.4 "Inter",system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--leaf)}
+.grp .key{margin-top:1.6rem}
+@media (max-width:1180px){.join .bd{grid-column:2}}
+@media (max-width:760px){
+  .join h2,.join .bd,.pbt,.grp>h2,.grp>.bd{grid-column:1}
+  .join h2{margin-bottom:1rem}
+  .pbt h1{font-size:2.6rem}
+  .yr{grid-template-columns:minmax(0,1fr);row-gap:.6rem}
+  .fl li{grid-template-columns:1.9rem minmax(0,1fr)}
+}
+</style>
+<style id="panel">
+.rvp{position:fixed;right:1rem;bottom:1rem;z-index:20;background:rgba(22,24,29,.96);color:#fff;border-radius:.8rem;
+  padding:.75rem .85rem .7rem;font-size:12.5px;line-height:1.35;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:min(92vw,30rem)}
+.rvp h3{font:600 12.5px/1.2 "Inter",system-ui,sans-serif;margin:0 0 .55rem;letter-spacing:.01em}
+.rvp h3 span{font-weight:400;opacity:.6}
+.rvp .row{display:flex;align-items:center;gap:.5rem;margin:.32rem 0}
+.rvp .k{width:4.4rem;flex:none;opacity:.62;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+.rvp button{font:500 12.5px/1 "Inter",system-ui,sans-serif;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  border-radius:999px;padding:.38rem .7rem;cursor:pointer}
+.rvp button[aria-pressed="true"]{background:#fff;color:#16181D;border-color:#fff}
+.rvp .ft{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem;opacity:.62;font-size:11px}
+.rvp .ft button{opacity:1}
+body[data-panel="off"] .rvp{display:none}
+@media print{.rvp{display:none}}
+</style>
+<link rel="canonical" href="https://teohebra.github.io/teo-hebra.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="author" content="Téo Hebra">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="CHEM-OMICS">
+<meta property="og:title" content="Téo Hebra · CNRS researcher at ICBMS, Lyon · CHEM-OMICS">
+<meta property="og:description" content="Téo Hebra, biochemist, CNRS researcher at ICBMS in Lyon, leads the research line Functional biochemistry at evolutionary scales within the CHEM-OMICS team: who he is, highlights of his CV, selected publications, and the full CV as a PDF.">
+<meta property="og:url" content="https://teohebra.github.io/teo-hebra.html">
+<meta property="og:image" content="https://teohebra.github.io/assets/sharing.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/charter-400-x.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/charter-700-x.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/inter-100-900-x.woff" as="font" type="font/woff" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://teohebra.github.io/#site", "url": "https://teohebra.github.io/", "name": "CHEM-OMICS", "inLanguage": "en"}, {"@type": "ProfilePage", "url": "https://teohebra.github.io/teo-hebra.html", "dateModified": "2026-12-15", "isPartOf": {"@id": "https://teohebra.github.io/#site"}, "mainEntity": {"@type": "Person", "@id": "https://teohebra.github.io/teo-hebra.html#person", "name": "Téo Hebra", "alternateName": "Teo Hebra", "givenName": "Téo", "familyName": "Hebra", "url": "https://teohebra.github.io/teo-hebra.html", "image": "https://teohebra.github.io/assets/teo-hebra.jpg", "jobTitle": "CNRS researcher", "email": "mailto:teo.hebra@cnrs.fr", "affiliation": {"@type": "ResearchOrganization", "name": "ICBMS, UMR 5246", "alternateName": "Institut de Chimie et Biochimie Moléculaires et Supramoléculaires", "url": "https://www.icbms.fr/en/", "address": {"@type": "PostalAddress", "addressLocality": "Villeurbanne", "addressCountry": "FR"}, "parentOrganization": [{"@type": "Organization", "name": "CNRS"}, {"@type": "CollegeOrUniversity", "name": "Université Claude Bernard Lyon 1"}]}, "memberOf": {"@type": "ResearchOrganization", "@id": "https://teohebra.github.io/#team", "name": "CHEM-OMICS", "url": "https://teohebra.github.io/"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Université Paris-Saclay"}, {"@type": "CollegeOrUniversity", "name": "Université Toulouse III – Paul Sabatier"}], "knowsAbout": ["specialized metabolism", "metabolomics", "mass spectrometry", "enzyme discovery", "biosynthesis", "plant biochemistry", "functional biochemistry"], "sameAs": ["https://orcid.org/0000-0002-5878-259X", "https://scholar.google.com/citations?user=xvCqTiIAAAAJ&hl=en", "https://github.com/TeoHebra", "https://openalex.org/A5006502076"]}}]}</script>
+<style>
+.top nav{display:flex;gap:clamp(1.25rem,2.4vw,2.25rem);font-size:.84rem;font-weight:450;letter-spacing:.01em}
+.brand,.top nav{flex:none;white-space:nowrap}
+.brand,.top nav a{text-decoration-thickness:1px}
+.top.tight .brand .bt{display:none}
+.top nav a:hover,.top nav a[aria-current]{color:#fff;text-decoration-color:currentColor}
+@media (max-width:600px){.top nav{gap:1.1rem}}
+@media (max-width:440px){.top nav{gap:.72rem;font-size:.8rem}}
+</style>
+</head>
+<body data-hl="rows" data-ph="hang">
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 24 24" role="img" aria-label="CHEM-OMICS"><title>CHEM-OMICS</title><path d="M12.9 3.41A8.64 8.64 0 1 1 7.38 19.3" fill="none" stroke="#4053D3" stroke-width="2.64"/><path d="M6.75 18.86A8.64 8.64 0 0 1 3.39 12.67" fill="none" stroke="#00A6DE" stroke-width="2.64"/><path d="M3.36 11.91A8.64 8.64 0 0 1 11.1 3.41" fill="none" stroke="#C39B0C" stroke-width="2.64"/><circle cx="12" cy="12" r="2.16" fill="#15171C"/></svg><span class="bt">CHEM-OMICS</span></a>
+  <nav aria-label="Pages"><a href="index.html#about">About</a><a href="index.html#research">Research</a><a href="teo-hebra.html" aria-current="page">People</a><a href="publications.html">Publications</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero" aria-labelledby="name">
+  <div class="wrap hd">
+    <figure class="photo"><img src="assets/teo-hebra.jpg" alt="Téo Hebra"></figure>
+    <div class="nm"><h1 id="name">Téo Hebra</h1><p class="theme">CNRS researcher</p></div>
+    <div class="pw"><p class="pi"><b>Functional biochemistry at evolutionary scales</b><span class="sep"> · </span><span class="tm"><a href="index.html">CHEM-OMICS</a>&nbsp;team, ICBMS</span></p></div>
+    <div class="act"><ul class="links"><li><a href="https://orcid.org/0000-0002-5878-259X" rel="me noopener" target="_blank">ORCID</a></li><li><a href="https://scholar.google.com/citations?user=xvCqTiIAAAAJ&amp;hl=en" rel="me noopener" target="_blank">Google Scholar</a></li><li><a href="https://github.com/TeoHebra" rel="me noopener" target="_blank">GitHub</a></li><li><a href="mailto:teo.hebra@cnrs.fr">teo.hebra@cnrs.fr</a></li></ul>
+      <a class="dl" href="assets/CV_Teo_Hebra.pdf" download="CV_Teo_Hebra.pdf">Download CV <small>PDF · 2 pages · 117 kB</small></a></div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap pf">
+    <section class="about" aria-label="About"><div class="bio"><p data-ts>I believe specialized metabolism is the most abundant goldmine of biochemical reactions and hints at the intricate evolutionary events that shaped life. My goal is to expand our understanding of specialized metabolism and bring this knowledge into applied fields such as biotech and medicine.</p><p data-ts>I am a biochemist who wants to uncover the wild chemistries life can perform, and how their biosyntheses emerged. I started my PhD journey at <a href="https://icsn.cnrs.fr/" target="_blank" rel="noopener">ICSN</a> (mass spectrometry/chemical ecology) through analytical chemistry and the specialized metabolism of fungi and bacteria. During my postdoctoral fellowship at the <a href="https://pluskal.group.uochb.cz/en" target="_blank" rel="noopener">Pluskal lab</a>, I ventured into plant biochemistry and repository-scale omics, at the junction of mass spectrometry metabolomics, protein mining and biochemical assays. I am now a CNRS researcher at <a href="https://www.icbms.fr/en/" target="_blank" rel="noopener">ICBMS</a> (Lyon), part of the <a href="index.html">CHEM-OMICS</a> team, where I lead the “Functional biochemistry at evolutionary scales” theme.</p></div></section>
+    <aside class="side" aria-label="Highlights">
+      <section><h2>Career</h2><ol><li><span class="d">2026 –</span><span class="t">CNRS researcher (Chargé de recherche)</span><span class="w">ICBMS, UMR 5246, Villeurbanne · lead, Functional biochemistry at evolutionary scales, CHEM-OMICS team</span></li><li><span class="d">2022 – 2026</span><span class="t">Postdoctoral researcher</span><span class="w">IOCB Prague, Czech Academy of Sciences · Pluskal lab</span></li><li><span class="d">2018 – 2021</span><span class="t">PhD in analytical chemistry</span><span class="w">ICSN-CNRS, Université Paris-Saclay</span></li></ol></section>
+      <section><h2>Grants</h2><ol><li><span class="d">2024 – 2026</span><span class="t">ERA Fellowship, Horizon Europe</span><span class="w">QuiescentFactory · €167,000</span></li><li><span class="d">2022 – 2024</span><span class="t">IOCB postdoctoral fellowship</span><span class="w">IOCB Prague · €60,750</span></li><li><span class="d">2018 – 2021</span><span class="t">Doctoral fellowship</span><span class="w">French Ministry of Higher Education and Research · €82,000</span></li></ol></section>
+      <section><h2>Prizes</h2><ol><li><span class="d">2022</span><span class="t">PhD thesis prizes</span><span class="w">RFMF and AFERP</span></li></ol></section>
+    </aside>
+  </div>
+  <section class="pubs" id="publications" aria-labelledby="h-pubs">
+    <div class="wrap pf">
+      <h2 id="h-pubs">Selected publications</h2>
+      <div class="bd"><ol class="pl"><li><a class="ti" href="https://doi.org/10.1021/acs.analchem.6c04527" target="_blank" rel="noopener">Accelerated characterization of active natural extracts with single-step microfractionation coupled to mass spectrometry and bioassays</a><span class="au">Smith J. D.*, Bouchal E.*, Knejzlík Z., … Pluskal T.†, <b>Hebra T.</b>†</span><span class="ve"><i>Analytical Chemistry</i>, 2026</span><span class="ro">Co-corresponding author</span></li><li><a class="ti" href="https://doi.org/10.1021/acs.biochem.6c00033" target="_blank" rel="noopener">A miniaturized, high-throughput aqueous solvent-centric method for protein solubility screening</a><span class="au">Svoboda A., Molineris M., Tureckiová T., Hlouchová K., Pluskal T., <b>Hebra T.</b>†</span><span class="ve"><i>Biochemistry</i>, 2026, 65 (11), 1755–1762</span><span class="ro">Last author</span></li><li><a class="ti" href="https://doi.org/10.1111/tpj.70086" target="_blank" rel="noopener">Computational metabolomics reveals overlooked chemodiversity of alkaloid scaffolds in <i>Piper fimbriulatum</i></a><span class="au">Damiani T.*, Smith J. D.*, <b>Hebra T.</b>*, … Dračínský M., Pluskal T.</span><span class="ve"><i>The Plant Journal</i>, 2025, 121 (5), e70086</span><span class="ro">Co-first author</span></li><li><a class="ti" href="https://doi.org/10.1021/acssynbio.3c00529" target="_blank" rel="noopener">POMBOX: a fission yeast cloning toolkit for molecular and synthetic biology</a><span class="au"><b>Hebra T.</b>, Smrčková H., Elkatmis B., Převorovský M., Pluskal T.</span><span class="ve"><i>ACS Synthetic Biology</i>, 2024, 13 (2), 558–567</span><span class="ro">First author</span></li><li><a class="ti" href="https://doi.org/10.1101/2024.01.29.577750" target="_blank" rel="noopener">Structure-enabled enzyme function prediction unveils elusive terpenoid biosynthesis in archaea</a><span class="au">Samusevich R.*, <b>Hebra T.</b>*, Bushuiev R., … Šivic J., Pluskal T.</span><span class="ve"><i>bioRxiv</i>, 2024</span><span class="ro">Co-first author</span></li><li><a class="ti" href="https://doi.org/10.1038/s41598-022-22256-3" target="_blank" rel="noopener">Combining OSMAC, metabolomic and genomic methods for the production and annotation of halogenated azaphilones and ilicicolins in termite symbiotic fungi</a><span class="au"><b>Hebra T.</b>, Pollet N., Touboul D., Eparvier V.</span><span class="ve"><i>Scientific Reports</i>, 2022, 12, 17310</span><span class="ro">First author</span></li></ol>
+        <p class="key"><span>* equal contribution</span><span>† corresponding author</span></p>
+        <p class="more">All 17 peer-reviewed articles and the preprints are on the
+          <a href="publications.html">Publications</a> page, on
+          <a href="https://orcid.org/0000-0002-5878-259X" target="_blank" rel="noopener">ORCID</a> and on <a href="https://scholar.google.com/citations?user=xvCqTiIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="join" id="join" aria-labelledby="h-join">
+    <div class="wrap pf">
+      <h2 id="h-join">Join or collaborate</h2>
+      <div class="bd"><p>I am always glad to hear from motivated students and researchers who want to work on specialized metabolism, enzymes and their evolution, for an internship, a PhD or a postdoc. There is no funded position open at the moment, but I am happy to build a project together and to apply for fellowships and funding with you.</p><p>Collaborations are welcome too. Write to me with a short CV and a few lines on what you would like to do.</p><p class="mail"><a href="mailto:teo.hebra@cnrs.fr">teo.hebra@cnrs.fr</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <p class="fw">CHEM-OMICS</p>
+  <p class="ft">Functional biochemistry at evolutionary scales</p>
+  <div class="foot-meta"><span>Research line led by <b>Téo Hebra</b> · <a href="mailto:teo.hebra@cnrs.fr">teo.hebra@cnrs.fr</a></span><span>ICBMS, UMR 5246 · CNRS · Université Claude Bernard Lyon 1 · Villeurbanne</span></div>
+</div></footer>
+<script>
+(function (G) {
+  "use strict";
+  var INF = 10000, FIL = 1e9;
+  var TEX = { tolerances: [1.26, 2, 3, 6], linePenalty: 10, hyphenPenalty: 50, exHyphenPenalty: 50,
+              doubleHyphen: 10000, finalHyphen: 5000, adj: 10000, runt: 0.18, runtDemerits: 0,
+              stretch: 1 / 2, shrink: 1 / 3, expand: 0, protrude: false, hyphenLast: true };
+  var P = {};
+  for (var key in TEX) P[key] = TEX[key];
+  P.expand = 0.02; P.protrude = true; P.hyphenPenalty = 500; P.hyphenLast = false; P.runtDemerits = 500 * 500;
+
+  function box(w, a, b, e) { return { t: 0, w: w, a: a, b: b, y: w * (e || 0), z: w * (e || 0) }; }
+  function glue(w, y, z, at, pr) { return { t: 1, w: w, y: y, z: z, at: at, pr: pr || 0 }; }
+  function pen(w, p, f, at, pr) { return { t: 2, w: w, p: p, f: f, at: at, pr: pr || 0 }; }
+
+  function kp(items, L, tol, o) {
+    o = o || P;
+    var n = items.length, sw = 0, sy = 0, sz = 0;
+    var active = [{ pos: -1, line: 0, fit: 1, dem: 0, sw: 0, sy: 0, sz: 0, prev: null, flag: false, r: 0 }];
+    function after(b) {
+      var w = sw, y = sy, z = sz;
+      for (var j = b; j < n; j++) {
+        var x = items[j];
+        if (x.t === 0) break;
+        if (x.t === 1) { w += x.w; y += x.y; z += x.z; }
+        else if (x.p <= -INF && j > b) break;
+      }
+      return [w, y, z];
+    }
+    function consider(b) {
+      var it = items[b], pw = it.t === 2 ? it.w : 0, pp = it.t === 2 ? it.p : 0, pf = it.t === 2 && it.f;
+      var pr = pp > -INF ? it.pr : 0;                  // what hangs into the margin at this break
+      var best = [null, null, null, null];
+      for (var k = 0; k < active.length; k++) {
+        var a = active[k], nat = sw - a.sw + pw - pr, Y = sy - a.sy, Z = sz - a.sz, r;
+        if (nat < L) r = Y > 0 ? (L - nat) / Y : Infinity;
+        else if (nat > L) r = Z > 0 ? (L - nat) / Z : -Infinity;
+        else r = 0;
+        if (r < -1 || pp <= -INF) { active.splice(k, 1); k--; }
+        if (r >= -1 && r <= tol) {
+          var bad = 100 * Math.pow(Math.abs(r), 3), d = Math.pow(o.linePenalty + bad, 2);
+          if (pp >= 0) d += pp * pp;
+          else if (pp > -INF) d -= pp * pp;
+          if (pf && a.flag) d += o.doubleHyphen;
+          var c = r < -0.5 ? 0 : r <= 0.5 ? 1 : r <= 1 ? 2 : 3;
+          if (Math.abs(c - a.fit) > 1) d += o.adj;
+          if (pp <= -INF) {
+            if (a.flag) d += o.finalHyphen;
+            if (a.line > 0 && nat < o.runt * L) d += o.runtDemerits;
+          }
+          d += a.dem;
+          if (!best[c] || d < best[c].dem) best[c] = { dem: d, a: a, r: r };
+        }
+      }
+      var s = after(b);
+      for (var c2 = 0; c2 < 4; c2++) if (best[c2]) active.push({ pos: b, line: best[c2].a.line + 1, fit: c2,
+        dem: best[c2].dem, sw: s[0], sy: s[1], sz: s[2], prev: best[c2].a, flag: !!pf, r: best[c2].r });
+    }
+    for (var i = 0; i < n && active.length; i++) {
+      var it = items[i];
+      if (it.t === 0) { sw += it.w; sy += it.y; sz += it.z; }
+      else if (it.t === 1) {
+        if (i > 0 && items[i - 1].t === 0) consider(i);
+        sw += it.w; sy += it.y; sz += it.z;
+      } else if (it.p < INF) consider(i);
+    }
+    var end = null;
+    for (var k = 0; k < active.length; k++) if (active[k].pos === n - 1 && (!end || active[k].dem < end.dem)) end = active[k];
+    if (!end) return null;
+    var out = [];
+    for (var nd = end; nd && nd.pos >= 0; nd = nd.prev) out.push({ pos: nd.pos, r: nd.r });
+    return out.reverse();
+  }
+
+  function breaks(items, L, o) {
+    o = o || P;
+    for (var i = 0; i < o.tolerances.length; i++) {
+      var b = kp(items, L, o.tolerances[i], o);
+      if (b) return { breaks: b, tol: o.tolerances[i] };
+    }
+    return null;
+  }
+
+  function items(chars, width, hy, o) {
+    o = o || P;
+    var out = [], n = chars.length, i = 0, sp = width.space, hw = width.hyphen, e = o.expand || 0;
+    var pr = function (ch) { return o.protrude && width.pr ? width.pr(ch) : 0; };
+    while (i < n) {
+      if (chars[i].ch === " ") { out.push(glue(sp, sp * o.stretch, sp * o.shrink, i, pr(chars[i - 1].ch))); i++; continue; }
+      var j = i;
+      while (j < n && chars[j].ch !== " ") j++;
+      var word = "";
+      for (var k = i; k < j; k++) word += chars[k].ch;
+      var cuts = [];
+      if (j < n || o.hyphenLast) word.replace(/[A-Za-z]+/g, function (m, at) {
+        var ps = hy && Object.prototype.hasOwnProperty.call(hy, m) ? hy[m] : [];
+        ps.forEach(function (p) { cuts.push({ at: at + p, hard: false }); });
+        return m;
+      });
+      for (var h = 0; h < word.length - 1; h++) if (word[h] === "-" && h > 0) cuts.push({ at: h + 1, hard: true });
+      cuts.sort(function (x, y) { return x.at - y.at; });
+      var last = 0;
+      cuts.forEach(function (c) {
+        if (c.at <= last || c.at >= word.length) return;
+        out.push(box(width(i + last, i + c.at), i + last, i + c.at, e));
+        out.push(c.hard ? pen(0, o.exHyphenPenalty, true, i + c.at, pr("-")) : pen(hw, o.hyphenPenalty, true, i + c.at, pr("-")));
+        last = c.at;
+      });
+      out.push(box(width(i + last, j), i + last, j, e));
+      i = j;
+    }
+    out.push(pen(0, INF, false, n), glue(0, FIL, 0, n), pen(0, -INF, false, n));
+    return out;
+  }
+
+  function lines(its, sol, nChars) {
+    var out = [], start = 0, from = 0;
+    sol.breaks.forEach(function (bk, li) {
+      var b = bk.pos, it = its[b], nat = 0, ng = 0, by = 0, bz = 0, to;
+      for (var j = start; j < b; j++) {
+        var x = its[j];
+        if (x.t === 0) { nat += x.w; by += x.y; bz += x.z; }
+        else if (x.t === 1 && x.y < FIL) { nat += x.w; ng++; }
+      }
+      var last = li === sol.breaks.length - 1;
+      var hyph = it.t === 2 && it.w > 0 && it.p < INF && b !== its.length - 1;
+      if (it.t === 2 && it.p > -INF) nat += it.w;
+      to = it.t === 1 ? it.at + 1 : it.at;
+      if (b === its.length - 1) to = nChars;
+      out.push({ from: from, to: to, hyph: hyph, nat: nat, spaces: ng, r: bk.r, last: last, by: by, bz: bz,
+                 pr: last ? 0 : it.pr || 0 });
+      var s = b + 1;
+      while (s < its.length && its[s].t !== 0) s++;
+      start = s;
+      from = s < its.length ? its[s].a : nChars;
+    });
+    return out;
+  }
+
+  G.TS12 = { P: P, TEX: TEX, kp: kp, breaks: breaks, items: items, lines: lines, box: box, glue: glue, pen: pen,
+             INF: INF, FIL: FIL };
+  if (typeof document === "undefined") return;
+
+  var HY = {"During":[3],"Functional":[4],"abundant":[4],"analytical":[2,3,6,7],"applied":[2],"assays":[2],"bacteria":[3,5],"believe":[2],"biochemical":[3,7,8],"biochemist":[3],"biochemistry":[3,7],"biosyntheses":[6,9],"chemical":[4,5],"chemistry":[4],"ecology":[4],"evolutionary":[3,5,9],"expand":[2],"fellowship":[3,6],"goldmine":[4],"intricate":[2,5],"journey":[4],"junction":[4],"knowledge":[5],"medicine":[3,4],"metabolism":[2,5,6],"mining":[3],"perform":[3],"postdoctoral":[4,7],"protein":[3],"reactions":[2,4],"repository":[5,6],"researcher":[2],"specialized":[3,7],"spectrometry":[4,8,9],"uncover":[2],"understanding":[2,5,10],"ventured":[3],"metabolomics":[2,5,6,8]};
+  var BASE = 100;                                    // words are measured at 100 px and scaled
+  var FMAX = 1.4, CPL_MIN = 55, CPL_MAX = 90;        // the fit: up to 1.4 units, lines of 55 to 90 characters
+  var ctx = document.createElement("canvas").getContext("2d");
+  var cache = {};
+  function fontOf(el, size) {
+    var cs = getComputedStyle(el);
+    return cs.fontStyle + " " + cs.fontWeight + " " + size + "px " + cs.fontFamily;
+  }
+  function measure(font, s) {
+    var k = font + "\u0001" + s;
+    if (cache[k] === undefined) {
+      ctx.font = font;
+      if ("fontKerning" in ctx) ctx.fontKerning = "normal";
+      if ("textRendering" in ctx) ctx.textRendering = "optimizeLegibility";
+      cache[k] = ctx.measureText(s).width;
+    }
+    return cache[k];
+  }
+  function leading(cpl) { return Math.min(1.70, 1.62 + 0.004 * Math.max(0, cpl - 72)); }
+
+  function flatten(el) {
+    var runs = [], chars = [], sp = true;
+    (function walk(node, chain) {
+      for (var c = node.firstChild; c; c = c.nextSibling) {
+        if (c.nodeType === 3) {
+          var r = runs.length, t = c.nodeValue;
+          runs.push({ chain: chain, el: node });
+          for (var k = 0; k < t.length; k++) {
+            var ch = t[k];
+            if (ch === " " || ch === "\n" || ch === "\t" || ch === "\r" || ch === "\f") { if (!sp) { chars.push({ ch: " ", run: r }); sp = true; } }
+            else if (ch !== "\u00AD") { chars.push({ ch: ch, run: r }); sp = false; }
+          }
+        } else if (c.nodeType === 1) walk(c, chain.concat([c]));
+      }
+    })(el, []);
+    while (chars.length && chars[chars.length - 1].ch === " ") chars.pop();
+    if (chars.length && chars[0].ch === " ") chars.shift();
+    return { chars: chars, runs: runs };
+  }
+
+  function widths(fl, f) {
+    var k = f / BASE, fonts = fl.runs.map(function (r) { return fontOf(r.el, BASE); });
+    var fn = function (a, b) {
+      var w = 0, s = "", run = -1;
+      for (var i = a; i < b; i++) {
+        var c = fl.chars[i];
+        if (c.run !== run && s) { w += measure(fonts[run], s); s = ""; }
+        run = c.run; s += c.ch;
+      }
+      if (s) w += measure(fonts[run], s);
+      return w * k;
+    };
+    var f0 = fonts[0] || fontOf(document.body, BASE), pt = protrusion(fl.runs.length ? fl.runs[0].el : document.body);
+    fn.space = measure(f0, " ") * k;
+    fn.hyphen = measure(f0, "-") * k;
+    fn.pr = function (ch) { return pt[ch] ? pt[ch] / 1000 * measure(f0, ch) * k : 0; };
+    return fn;
+  }
+
+  function table(s) {
+    var t = {};
+    s.split(" ").forEach(function (e) { t[e.charAt(0)] = +e.slice(1); });
+    return t;
+  }
+  var PROTRUDE = {
+    charter: table("A50 D50 F50 K50 L50 O50 Q70 R50 T50 V50 W50 X50 Y50 k50 r50 t50 v50 w50 x50 y50 1150 250 450 780 950 " +
+                   ".600 ,500 :400 ;300 !100 ?200 @50 ~250 %50 *300 +250 )200 ]100 /200 -500 \u2013300 \u2014250 " +
+                   "\u2018400 \u2019400 \u201C300 \u201D300"),
+    pagella: table("A50 K50 L50 T50 V50 W50 X50 Y50 k50 p50 r50 v50 w50 x50 y70 1100 750 .700 ,500 :500 ;500 !100 ?200 " +
+                   "@50 ~250 &100 %100 *200 +250 )300 /300 -500 \u2013300 \u2014200 \u2018700 \u2019700 \u201C400 \u201D400"),
+    schola: table("A50 F50 K50 L50 T50 V50 W50 X50 Y50 k50 r50 v50 w50 x50 y50 150 450 750 .700 ,500 :500 ;300 !100 ?100 " +
+                  "@50 ~250 %50 *200 +250 )200 /200 -500 \u2013200 \u2014150 \u2018400 \u2019400 \u201C300 \u201D300")
+  };
+  function protrusion(el) {
+    var fam = getComputedStyle(el).fontFamily;
+    return PROTRUDE[/Pagella/.test(fam) ? "pagella" : /Schola/.test(fam) ? "schola" : "charter"];
+  }
+
+  function setLines(el, fl, lns, L) {
+    var frag = document.createDocumentFragment();
+    lns.forEach(function (ln) {
+      var line = document.createElement("span"), ki = document.createElement("span"), stack = [], cur = ki, text = "", run = -1;
+      line.className = "kl" + (ln.last ? " kz" : "");
+      ki.className = "ki";
+      line.appendChild(ki);
+      spacing(line, fl, ln, L);
+      function open(chain) {
+        var k = 0;
+        while (k < stack.length && k < chain.length && stack[k].orig === chain[k]) k++;
+        stack.length = k;
+        cur = k ? stack[k - 1].el : ki;
+        for (; k < chain.length; k++) {
+          var cl = chain[k].cloneNode(false);
+          cl.removeAttribute("id");
+          cur.appendChild(cl);
+          stack.push({ orig: chain[k], el: cl });
+          cur = cl;
+        }
+      }
+      function flush() { if (text) { cur.appendChild(document.createTextNode(text)); text = ""; } }
+      for (var i = ln.from; i < ln.to; i++) {
+        var c = fl.chars[i];
+        if (c.run !== run) { flush(); open(fl.runs[c.run].chain); run = c.run; }
+        text += c.ch;
+      }
+      flush();
+      if (ln.hyph) { var h = document.createElement("span"); h.className = "kh"; cur.appendChild(h); }
+      frag.appendChild(line);
+    });
+    el.textContent = "";
+    el.appendChild(frag);
+  }
+
+  function spacing(line, fl, ln, L) {
+    var n = ln.to - ln.from;
+    if (n && fl.chars[ln.to - 1].ch === " ") n--;
+    if (ln.hyph) n++;
+    ln.n = n;
+    ln.target = null;
+    ln.ls = 0;
+    ln.ws = 0;
+    if (ln.last && ln.r >= 0) return;
+    var share = ln.r >= 0 ? Math.min(ln.r, 1) * ln.by : Math.max(ln.r, -1) * ln.bz;
+    if (n > 1) ln.ls = share / n;
+    if (ln.spaces) ln.ws = (L + ln.pr - ln.nat - ln.ls * (n - 1)) / ln.spaces;
+    else if (n > 1) ln.ls = (L + ln.pr - ln.nat) / (n - 1);
+    ln.target = L + ln.pr + ln.ls;
+    if (ln.ls) line.style.letterSpacing = ln.ls.toFixed(3) + "px";
+    if (ln.ws) line.style.wordSpacing = ln.ws.toFixed(3) + "px";
+    line.setAttribute("data-pr", ln.pr.toFixed(3));
+  }
+
+  function trim(el, lns) {
+    var ls = el.querySelectorAll(".kl"), w = [], i, err = 0;
+    for (i = 0; i < ls.length; i++) w.push(ls[i].firstChild.getBoundingClientRect().width);
+    for (i = 0; i < ls.length; i++) {
+      var ln = lns[i];
+      if (ln.target === null) continue;
+      var d = ln.target - w[i];
+      err = Math.max(err, Math.abs(d));
+      if (ln.spaces) { ln.ws += d / ln.spaces; ls[i].style.wordSpacing = ln.ws.toFixed(3) + "px"; }
+      else if (ln.n > 1) {
+        ln.ls += d / (ln.n - 1); ln.target += d / (ln.n - 1); ls[i].style.letterSpacing = ln.ls.toFixed(3) + "px";
+      }
+    }
+    return err;
+  }
+
+  function softHyphens(el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), t;
+    while ((t = w.nextNode())) t.nodeValue = t.nodeValue.replace(/[A-Za-z]+/g, function (m) {
+      if (!Object.prototype.hasOwnProperty.call(HY, m)) return m;
+      var out = "", last = 0;
+      HY[m].forEach(function (p) { out += m.slice(last, p) + "\u00AD"; last = p; });
+      return out + m.slice(last);
+    });
+  }
+
+  function restore(el) {
+    el.textContent = "";
+    el.__ts11.forEach(function (c) { el.appendChild(c.cloneNode(true)); });
+    el.classList.remove("ts-kp", "ts-br");
+  }
+
+  function inner(el) {
+    var cs = getComputedStyle(el);
+    return el.getBoundingClientRect().width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth);
+  }
+
+  function typeset(el, mode, final) {
+    restore(el);
+    if (mode === "browser") { softHyphens(el); el.classList.add("ts-br"); return { el: el }; }
+    var o = mode === "tex" ? TEX : P;
+    var fs = parseFloat(getComputedStyle(el).fontSize), L = inner(el);
+    var fl = flatten(el), wd = widths(fl, fs), its = items(fl.chars, wd, HY, o), sol = breaks(its, L, o);
+    if (!sol) { softHyphens(el); el.classList.add("ts-br"); return { el: el, fallback: true }; }
+    var lns = lines(its, sol, fl.chars.length);
+    setLines(el, fl, lns, L);
+    el.classList.add("ts-kp");
+    var err = final ? trim(el, lns) : null;
+    return { el: el, fl: fl, lines: lns, tol: sol.tol, space: wd.space, L: L, fs: fs, err: err };
+  }
+
+  function report(o) {
+    var ls = o.el.querySelectorAll(".kl"), out = { lines: ls.length, chars: [], spaces: [], track: [], dev: 0, hyphens: 0,
+      doubles: 0, tol: o.tol, err: o.err, last: 0, hang: 0 };
+    for (var i = 0; i < ls.length; i++) {
+      var ln = o.lines[i];
+      if (ln.hyph) { out.hyphens++; if (i && o.lines[i - 1].hyph) out.doubles++; }
+      var w = ls[i].firstChild.getBoundingClientRect().width;
+      if (ln.last) { out.last = w / o.L; continue; }
+      out.chars.push(ln.n);
+      out.spaces.push((o.space + (ln.ws || 0) + (ln.ls || 0)) / o.space);
+      out.track.push((ln.ls || 0) / o.fs * 1000);
+      if (ln.pr > 0) out.hang++;
+      out.dev = Math.max(out.dev, Math.abs(w - ln.target));
+    }
+    return out;
+  }
+
+  function range(v) { return v.length ? [Math.min.apply(null, v), Math.max.apply(null, v)] : null; }
+
+
+  var ALL = [], state = { ready: false };
+  function collect() {
+    ALL = [].slice.call(document.querySelectorAll("[data-ts]"));
+    ALL.forEach(function (el) { el.__ts11 = [].slice.call(el.childNodes).map(function (c) { return c.cloneNode(true); }); });
+  }
+  function shown(el) { return el.getClientRects().length > 0; }
+  function run() {
+    ALL.forEach(restore);
+    var paras = ALL.filter(shown).map(function (el) {
+      var o = typeset(el, "optimal", true);
+      return o.lines ? report(o) : { browser: true, fallback: !!o.fallback };
+    });
+    state = { ready: true, n: paras.length, paras: paras };
+    G.TSP = G.TS12;
+    G.TS12.state = state;
+    document.documentElement.classList.remove("ts-wait");
+    document.dispatchEvent(new CustomEvent("tsp", { detail: state }));
+  }
+  function faces() {
+    var set = {};
+    ALL.filter(shown).forEach(function (el) {
+      [el].concat([].slice.call(el.querySelectorAll("*"))).forEach(function (e) { set[fontOf(e, BASE)] = 1; });
+    });
+    return Object.keys(set);
+  }
+  var queued = false;
+  function soon() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      Promise.all(faces().map(function (f) { return document.fonts.load(f); })).then(run, run);
+    });
+  }
+  G.TS12.run = run;
+  G.TS12.soon = soon;
+  function start() {
+    collect();
+    new MutationObserver(soon).observe(document.body, { attributes: true, attributeFilter: ["data-hl", "data-ph"] });
+    addEventListener("resize", soon);
+    document.fonts.ready.then(soon);
+    soon();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})(typeof window !== "undefined" ? window : globalThis);
+
+</script>
+
+<script>(function () {
+  var top = document.querySelector(".top"), wrap = top.querySelector(".wrap");
+  function fit() {
+    top.classList.remove("tight");
+    top.classList.toggle("tight", wrap.scrollWidth > wrap.clientWidth + 0.5);
+  }
+  addEventListener("resize", fit);
+  document.fonts.ready.then(fit);
+  fit();
+})();</script>
+</body>
+</html>

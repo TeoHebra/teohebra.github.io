@@ -5,4 +5,4 @@ Research website of Téo Hebra, CNRS researcher at ICBMS (Lyon), research line
 
 Live at https://teohebra.github.io/
 
-`index.html` is the whole site in one self-contained file (fonts, figures and CV inlined).
+Three static pages (`index.html`, `teo-hebra.html`, `publications.html`) and their files in `assets/`.
